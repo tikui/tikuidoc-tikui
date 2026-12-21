@@ -30,7 +30,7 @@
     "node": ">=18.0.0"
   },
   "peerDependencies": {
-    "sass": ">=1.92.0 <2.0.0"
+    "sass": ">=1.92.0 <3.0.0"
   },
   "devDependencies": {
     "@fontsource/montserrat": "5.3.1",
