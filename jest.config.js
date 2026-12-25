@@ -1,8 +1,10 @@
 module.exports = {
-  moduleFileExtensions: ['js', 'json', 'jsx', 'ts', 'tsx', 'node'],
+  moduleFileExtensions: ['js', 'json', 'jsx', 'ts', 'tsx', 'mjs', 'node'],
   transform: {
-    '^.+\\.tsx?$': 'ts-jest',
+    '^.+\\.ts$': 'ts-jest',
+    '^.+\\.(tsx|mjs)$': ['ts-jest', { tsconfig: 'test/tsconfig.json' }],
   },
+  transformIgnorePatterns: ['/node_modules/(?!preact/)'],
   moduleNameMapper: {
     '^@/(.*)$': '<rootDir>/src/$1',
   },

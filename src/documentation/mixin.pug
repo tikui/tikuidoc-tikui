@@ -1,9 +1,9 @@
 mixin tikui-navbar(url, title)
-  -const brandUrl = url || '[[TIKUI_BASEPATH]]';
+  -const brandUrl = url || '[[TIKUI_BASEPATH]]index.html';
   -const brandTitle = title || 'Tikui';
   header.tikui-header
     .tikui-header--slot
-      a.tikui-title-brand(href=url)=brandTitle
+      a.tikui-title-brand(href=brandUrl)=brandTitle
     .tikui-header--slot
       nav
         ul.tikui-header-navigation
