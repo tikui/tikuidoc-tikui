@@ -1,9 +1,7 @@
+-const shownBlocks = codeBlocks || [{ language: 'html', code: htmlCode, raw: htmlRaw }, { language: 'pug', code: pugCode, raw: pugRaw }];
 .tikui-line-section.-s24
-  .tikui-line-section--column
-    pre.doc-code-example
-      code.code.language-html !{htmlCode}
-    button.tikui-button.-small(onclick='copyCode(this)' data-code=htmlRaw) Copy
-  .tikui-line-section--column
-    pre.doc-code-example
-      code.code.language-pug !{pugCode}
-    button.tikui-button.-small(onclick='copyCode(this)' data-code=pugRaw) Copy
+  each codeBlock in shownBlocks
+    .tikui-line-section--column
+      pre.doc-code-example
+        code.code(class=`language-${codeBlock.language}`) !{codeBlock.code}
+      button.tikui-button.-small(onclick='copyCode(this)' data-code=codeBlock.raw) Copy
