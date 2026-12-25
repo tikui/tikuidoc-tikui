@@ -1,19 +1,21 @@
 {
   "name": "tikuidoc-tikui",
-  "version": "10.3.0",
+  "version": "10.4.0",
   "description": "Tikui documentation",
   "main": "tikuidoc.json",
   "files": [
     "tikuidoc.json",
     "part",
-    "src"
+    "src",
+    "tsx/*.tsx"
   ],
   "scripts": {
     "test": "jest",
-    "lint": "concurrently npm:sass:lint npm:pug:lint",
+    "lint": "concurrently npm:sass:lint npm:pug:lint npm:tsx:lint",
     "format": "prettier . --check",
     "format:fix": "prettier . --write",
     "pug:lint": "pug-lint src && pug-lint part",
+    "tsx:lint": "tsc -p tsx",
     "sass:lint": "stylelint \"src/**/*.scss\"",
     "sass:lint:fix": "stylelint \"src/**/*.scss\" --fix",
     "build": "tsx build.ts",
@@ -30,15 +32,25 @@
     "node": ">=18.0.0"
   },
   "peerDependencies": {
+    "preact": ">=10.26.0 <12.0.0",
     "sass": ">=1.92.0 <3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "preact": {
+      "optional": true
+    }
   },
   "devDependencies": {
     "@fontsource/montserrat": "5.3.1",
+    "@tikui/core": "9.2.0-alpha.2",
     "@types/jest": "30.0.0",
     "@types/pug": "2.0.10",
     "concurrently": "10.1.0",
+    "esbuild": "0.28.2",
     "husky": "9.1.7",
     "jest": "30.5.2",
+    "preact": "11.3.0",
+    "preact-render-to-string": "6.8.4",
     "prettier": "3.10.3",
     "prismjs": "1.30.0",
     "pug": "3.0.4",
