@@ -33,6 +33,34 @@ script(src='[[TIKUI_BASEPATH]]documentation/lib/prismjs/prism.js')
 
 For another grammar or style, use `expose` in your `tikuiconfig.json`.
 
+## Use the layouts in TSX
+
+With `@tikui/core` 9.2.0 or later, the layouts and the navigation bar are also available for [TSX pages](https://github.com/tikui/tikui-core#tsx-pages):
+
+```tsx
+import { ComponentDoc } from '@tikui/core/tsx';
+import { LayoutAtomic, Navbar, NavbarItem } from 'tikuidoc-tikui/tsx';
+
+const Header = () => (
+  <Navbar url="[[TIKUI_BASEPATH]]index.html" title="Tikui">
+    <NavbarItem url="[[TIKUI_BASEPATH]]atom" name="Atoms" selected />
+  </Navbar>
+);
+
+export default () => (
+  <LayoutAtomic title="Atoms" header={<Header />}>
+    <ComponentDoc src="atom/button/button.md" />
+  </LayoutAtomic>
+);
+```
+
+| TSX                                                            | Pug                                  |
+| -------------------------------------------------------------- | ------------------------------------ |
+| `Layout`                                                       | `/documentation/layout`              |
+| `LayoutAtomic`                                                 | `/documentation/layout-atomic`       |
+| `Navbar`, `NavbarItem`                                         | `/documentation/mixin`               |
+| `AtomQuote`, `MoleculeQuote`, `OrganismQuote`, `TemplateQuote` | `/documentation/atomic-design/quote` |
+
 ## About
 
 Initially, Bootstrap was needed to make the documentation work. Now we have a dedicated style but if you still want to use the Bootstrap one, you may need to install `tikuidoc-bootstrap` and change `tikui` by `bootstrap` in your `tikuiconfig.json`.
