@@ -1,6 +1,6 @@
 {
   "name": "tikuidoc-tikui",
-  "version": "10.2.0",
+  "version": "10.3.0",
   "description": "Tikui documentation",
   "main": "tikuidoc.json",
   "files": [
@@ -40,6 +40,7 @@
     "husky": "9.1.7",
     "jest": "30.5.2",
     "prettier": "3.10.3",
+    "prismjs": "1.30.0",
     "pug": "3.0.4",
     "pug-lint": "2.7.0",
     "stylelint": "18.3.0",

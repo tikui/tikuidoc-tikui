@@ -22,6 +22,17 @@ Here is an example for a module named `tikuidoc-tikui`:
 
 Then you can do exactly what you do with a standard Tikui project.
 
+## Highlight code in your pages
+
+[Prism](https://prismjs.com/) is available for your own pages, with the `markup` (HTML), `css`, `scss`, `javascript`, `typescript`, `jsx`, `tsx`, `pug`, `json` and `bash` grammars:
+
+```pug
+link(rel='stylesheet', href='[[TIKUI_BASEPATH]]documentation/lib/prismjs/prism-okaidia.css')
+script(src='[[TIKUI_BASEPATH]]documentation/lib/prismjs/prism.js')
+```
+
+For another grammar or style, use `expose` in your `tikuiconfig.json`.
+
 ## About
 
 Initially, Bootstrap was needed to make the documentation work. Now we have a dedicated style but if you still want to use the Bootstrap one, you may need to install `tikuidoc-bootstrap` and change `tikui` by `bootstrap` in your `tikuiconfig.json`.
