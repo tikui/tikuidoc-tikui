@@ -33,7 +33,7 @@
     "sass": ">=1.92.0 <3.0.0"
   },
   "devDependencies": {
-    "@fontsource/montserrat": "5.3.1",
+    "@fontsource/montserrat": "6.0.0",
     "@types/jest": "30.0.0",
     "@types/pug": "2.0.10",
     "concurrently": "10.1.0",
