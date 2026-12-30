@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import vm from 'vm';
 import pug from 'pug';
+import { describe, expect, it } from 'vitest';
 
 const DOCUMENTATION_DIR = path.resolve(__dirname, '..', 'src', 'documentation');
 const PRISM_DIR = path.resolve(DOCUMENTATION_DIR, 'lib', 'prismjs');

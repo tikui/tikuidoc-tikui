@@ -1,5 +1,6 @@
 import path from 'path';
 import fs from 'fs';
+import { describe, expect, it } from 'vitest';
 
 const PART_DIR = path.resolve(__dirname, '..', 'part');
 
