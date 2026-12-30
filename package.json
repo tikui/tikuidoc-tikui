@@ -41,7 +41,7 @@
     }
   },
   "devDependencies": {
-    "@fontsource/montserrat": "6.0.0",
+    "@fontsource/montserrat": "6.0.1",
     "@types/jest": "30.0.0",
     "@types/pug": "2.0.10",
     "concurrently": "10.1.0",
