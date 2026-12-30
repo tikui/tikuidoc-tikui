@@ -1,5 +1,6 @@
 import path from 'path';
 import pug from 'pug';
+import { describe, expect, it } from 'vitest';
 
 const renderCode = pug.compileFile(path.resolve(__dirname, '..', 'part', 'code.pug'));
 

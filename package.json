@@ -10,7 +10,7 @@
     "tsx/*.tsx"
   ],
   "scripts": {
-    "test": "jest",
+    "test": "vitest run",
     "lint": "concurrently npm:sass:lint npm:pug:lint npm:tsx:lint",
     "format": "prettier . --check",
     "format:fix": "prettier . --write",
@@ -42,11 +42,9 @@
   },
   "devDependencies": {
     "@fontsource/montserrat": "6.0.0",
-    "@types/jest": "30.0.0",
     "@types/pug": "2.0.10",
     "concurrently": "10.1.0",
     "husky": "9.1.7",
-    "jest": "30.5.2",
     "preact": "11.3.0",
     "preact-render-to-string": "6.8.4",
     "prettier": "3.10.3",
@@ -57,8 +55,8 @@
     "stylelint-config-concentric-order": "5.5.0",
     "stylelint-config-standard-scss": "18.0.0",
     "stylelint-order": "^9.0.0",
-    "ts-jest": "29.4.16",
     "tsx": "4.23.16",
-    "typescript": "5.9.3"
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
   }
 }

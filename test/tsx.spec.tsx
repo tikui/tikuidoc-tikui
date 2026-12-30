@@ -2,6 +2,7 @@ import path from 'path';
 import type { VNode } from 'preact';
 import { render } from 'preact-render-to-string';
 import pug from 'pug';
+import { describe, expect, it } from 'vitest';
 import {
   AtomQuote,
   Layout,
