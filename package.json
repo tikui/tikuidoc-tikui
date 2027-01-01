@@ -58,7 +58,7 @@
     "stylelint-config-standard-scss": "18.0.0",
     "stylelint-order": "^9.0.0",
     "ts-jest": "29.4.16",
-    "tsx": "4.23.16",
+    "tsx": "4.23.17",
     "typescript": "5.9.3"
   }
 }
